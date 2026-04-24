@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> WebGIS 应用</title>
+    
+    <!-- ArcGIS Maps SDK 4.32 -->
+    <link rel="stylesheet" href="https://js.arcgis.com/4.32/esri/themes/light/main.css">
+    <script src="https://js.arcgis.com/4.32/"></script>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">🗺️ 我的地图应用</div>
+        <div class="subtitle">基于 ArcGIS Maps SDK for JavaScript 4.32</div>
+    </header>
+
+    <div class="main-container">
+        <div class="map-wrapper">
+            <div id="mapView"></div>
+            <div id="widgets-container">
+                <div id="searchWidget"></div>
+                <div id="layerListWidget"></div>
+            </div>
+        </div>
+
+        <aside class="basemap-gallery">
+            <h3>🗂️ 底图库</h3>
+            <div id="basemapGallery"></div>
+            <div class="basemap-info">
+                <p>点击上方缩略图切换不同底图样式</p>
+                <p style="color:#999;font-size:11px;margin-top:8px;">使用国内天地图服务</p>
+            </div>
+        </aside>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
